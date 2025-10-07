@@ -22,4 +22,4 @@ Simple controls, fast-paced gameplay, and endless fun.
 ## 🏗️ Build
 Target Platforms: Android / iOS  
 Supports both touch and joystick controls.
-![Unity](https://img.shields.io/badge/Engine-Unity-black?logo=unity&logoColor=white)
+
